@@ -28,7 +28,9 @@ namespace strycast::hip { using namespace ::gufo::hip; }
 namespace strycast::hip::detail { using namespace ::gufo::hip::detail; }
 namespace strycast::json { using namespace ::gufo::json; }
 namespace strycast::platform { using namespace ::gufo::platform; }
-namespace strycast::quant { using namespace ::gufo::quant; }
+// Gufo 0.40 moved QuantizedBlockElements, QuantizedRowBytes and EncodedSizeBytes from gufo::quant to gufo::core
+// (SDK change 0.3/core-split-layers): strycast::quant keeps seeing them.
+namespace strycast::quant { using namespace ::gufo::quant; using namespace ::gufo::core; }
 namespace strycast::sampling { using namespace ::gufo::sampling; }
 namespace strycast::server { using namespace ::gufo::server; }
 namespace strycast::speculative { using namespace ::gufo::speculative; }
